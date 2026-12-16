@@ -1,5 +1,12 @@
-## Hi there 👋
+## Hi, I'm Tasnim! 👋
 
+I'm an IT student passionate about **AI Engineering, Robotics, and Research**.
+
+I'm interested in exploring Artificial Intelligence, developing intelligent systems, and building innovative software- and hardware-based products.
+
+I enjoy experimenting with new technologies, learning through hands-on projects, and exploring research opportunities to turn ideas into practical solutions.
+
+🚀 Currently exploring AI Engineering and working on various software and hardware projects.
 <!--
 **tasmu6/tasmu6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
