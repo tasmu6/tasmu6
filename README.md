@@ -27,6 +27,10 @@ I enjoy experimenting with new technologies, learning through hands-on projects,
 - TensorFlow & PyTorch
 
 ## 🚀 Projects
+### 🎓 CGPA Calculator
+- A Java Swing desktop application for calculating SGPA and CGPA.
+- Technologies: Java, Java Swing, AWT.
+- [View Project](https://github.com/tasmu6/-CGPA-Calculator)
 
 ### Software Projects
 - **Birthday Template** — An HTML-based birthday webpage.
